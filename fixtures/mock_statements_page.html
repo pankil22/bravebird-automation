@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="account-user" content="demo_user"><title>Statements - Northwind</title><style>
+body{font-family:system-ui,Segoe UI,Arial;margin:0;background:#f4f6fa;color:#1b2333}
+.topbar{display:flex;justify-content:space-between;align-items:center;background:#123c69;color:#fff;padding:12px 24px}
+.topbar a{color:#fff;margin-right:16px;text-decoration:none}.wrap{max-width:860px;margin:24px auto;background:#fff;padding:24px;border-radius:8px;box-shadow:0 1px 4px #0002}
+.banner{background:#fff3cd;border:1px solid #e0c36b;padding:12px;border-radius:6px}.err{color:#b00020;margin:8px 0}
+.field{margin:14px 0}.field label{display:block;font-weight:600;margin-bottom:4px}input,select{padding:8px;min-width:260px}
+.btn{background:#123c69;color:#fff;border:0;padding:10px 18px;border-radius:6px;cursor:pointer}.tabs a{margin-right:18px}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:8px;text-align:left}
+</style></head><body><div class="topbar"><nav class="main-nav"><a href="/dashboard">Home</a><a href="/accounts">Accounts</a></nav><span class="user-chip" data-testid="user-menu">Signed in as demo_user</span></div><main class="wrap"><h1>Everyday Checking - Statements</h1><nav class="tabs" aria-label="Account sections"><a href="/accounts/acct01">Overview</a><a href="/accounts/acct01/statements">Statements</a></nav><p>Request a statement below. It opens in a new tab.</p><iframe name="statement-request" title="Request a statement" style="width:100%;height:420px;border:1px solid #ccc" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;style&gt;
+body{font-family:system-ui,Segoe UI,Arial;margin:0;background:#f4f6fa;color:#1b2333}
+.topbar{display:flex;justify-content:space-between;align-items:center;background:#123c69;color:#fff;padding:12px 24px}
+.topbar a{color:#fff;margin-right:16px;text-decoration:none}.wrap{max-width:860px;margin:24px auto;background:#fff;padding:24px;border-radius:8px;box-shadow:0 1px 4px #0002}
+.banner{background:#fff3cd;border:1px solid #e0c36b;padding:12px;border-radius:6px}.err{color:#b00020;margin:8px 0}
+.field{margin:14px 0}.field label{display:block;font-weight:600;margin-bottom:4px}input,select{padding:8px;min-width:260px}
+.btn{background:#123c69;color:#fff;border:0;padding:10px 18px;border-radius:6px;cursor:pointer}.tabs a{margin-right:18px}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:8px;text-align:left}
+ body{background:#fff}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;form id=&quot;stmt-form&quot; class=&quot;stmt-form&quot; onsubmit=&quot;return false&quot; style=&quot;padding:16px&quot;&gt;
+ &lt;div class=&quot;field&quot;&gt;&lt;label for=&quot;stype&quot;&gt;Statement type&lt;/label&gt;
+  &lt;select id=&quot;stype&quot; name=&quot;type&quot;&gt;&lt;option value=&quot;&quot;&gt;Select...&lt;/option&gt;&lt;option value=&quot;monthly&quot;&gt;Monthly&lt;/option&gt;
+  &lt;option value=&quot;annual&quot;&gt;Annual summary&lt;/option&gt;&lt;option value=&quot;tax&quot;&gt;Tax certificate&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+ &lt;div class=&quot;field&quot;&gt;&lt;label for=&quot;speriod&quot;&gt;Period&lt;/label&gt;
+  &lt;select id=&quot;speriod&quot; name=&quot;period&quot; disabled=&quot;&quot;&gt;&lt;option value=&quot;&quot;&gt;Choose a statement type first&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+ &lt;fieldset class=&quot;field&quot;&gt;&lt;legend&gt;Format&lt;/legend&gt;
+  &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;format&quot; value=&quot;pdf&quot; checked=&quot;&quot;&gt; PDF&lt;/label&gt;
+  &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;format&quot; value=&quot;csv&quot;&gt; CSV&lt;/label&gt;&lt;/fieldset&gt;
+ &lt;div class=&quot;field&quot;&gt;&lt;label&gt;&lt;input type=&quot;checkbox&quot; name=&quot;txns&quot; id=&quot;txns&quot; checked=&quot;&quot;&gt; Include transactions&lt;/label&gt;&lt;/div&gt;
+ &lt;button type=&quot;button&quot; id=&quot;gen&quot; class=&quot;btn btn-primary&quot;&gt;Generate statement&lt;/button&gt;
+ &lt;p id=&quot;msg&quot; class=&quot;err&quot; role=&quot;alert&quot;&gt;&lt;/p&gt;
+&lt;/form&gt;
+&lt;/body&gt;&lt;/html&gt;"></iframe></main></body></html>

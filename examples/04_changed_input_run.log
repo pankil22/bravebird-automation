@@ -1,0 +1,19 @@
+22:13:33 INFO  runner | run 20261204-221333-mock-bdb4: portal=mock input=mock_alt.json
+22:13:34 INFO  runner | session: reused saved state (url: not redirected; identity marker: matches; api probe: HTTP 200)
+22:13:34 INFO  runner | stage session.restore          ok in    264 ms
+22:13:34 INFO  resolver | resolver: nav.accounts           -> structure structure=nav >> role=link[name='Accounts'] [frame=main]
+22:13:34 INFO  runner | stage nav.accounts             ok in     94 ms
+22:13:34 INFO  resolver | resolver: nav.account[High-Yield Savings] -> role      role=link name='High-Yield Savings' [frame=main]
+22:13:34 INFO  runner | stage nav.account              ok in    116 ms
+22:13:34 INFO  resolver | resolver: nav.statements         -> role      role=link name='Statements' [frame=main]
+22:13:34 INFO  runner | stage nav.statements           ok in    117 ms
+22:13:34 INFO  resolver | resolver: form.statement_type    -> role      role=combobox name='Statement type' [frame=statement-request]
+22:13:34 INFO  resolver | resolver: form.period            -> role      role=combobox name='Period' [frame=statement-request]
+22:13:35 INFO  resolver | resolver: form.format[PDF]       -> role      role=radio name='PDF' [frame=statement-request]
+22:13:35 INFO  resolver | resolver: form.include_transactions -> role      role=checkbox name='Include transactions' [frame=statement-request]
+22:13:35 INFO  runner | stage form.fill                ok in    898 ms
+22:13:35 INFO  resolver | resolver: form.generate          -> role      role=button name='Generate statement' [frame=statement-request]
+22:13:35 INFO  resolver | resolver: statement.download     -> role      role=link name=/download/i [frame=main]
+22:13:35 INFO  portal | captured Northwind_[REDACTED:account-number]_annual_2024.pdf (862 bytes) via native_download
+22:13:35 INFO  runner | stage capture.document         ok in    181 ms
+22:13:35 INFO  runner | run 20261204-221333-mock-bdb4: SUCCESS in 2175 ms -> 20261204-221333-mock-bdb4/manifest.json

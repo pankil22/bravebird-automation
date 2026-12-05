@@ -1,0 +1,224 @@
+{
+  "stage": "capture.document",
+  "error_type": "ElementNotFound",
+  "error": "element 'form.generate' not found by any strategy (8 attempts)",
+  "retryable": null,
+  "attempts": [
+    {
+      "attempt": 1,
+      "error_type": "ElementNotFound",
+      "message": "element 'form.generate' not found by any strategy (8 attempts)",
+      "retryable": true,
+      "waited_s": 0.73
+    },
+    {
+      "attempt": 2,
+      "error_type": "ElementNotFound",
+      "message": "element 'form.generate' not found by any strategy (8 attempts)",
+      "retryable": true,
+      "waited_s": 2.5
+    },
+    {
+      "attempt": 3,
+      "error_type": "ElementNotFound",
+      "message": "element 'form.generate' not found by any strategy (8 attempts)",
+      "retryable": true,
+      "waited_s": 0.0
+    }
+  ],
+  "resolver_attempts": [
+    {
+      "target": "form.generate",
+      "strategy": "role",
+      "detail": "role=button name='Generate statement'",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "role",
+      "detail": "role=button name='Generate statement'",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "structure",
+      "detail": "structure=form button[type=button]",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "structure",
+      "detail": "structure=form button[type=button]",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=#gen",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=.btn-primary",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=#gen",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=.btn-primary",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "role",
+      "detail": "role=button name='Generate statement'",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "role",
+      "detail": "role=button name='Generate statement'",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "structure",
+      "detail": "structure=form button[type=button]",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "structure",
+      "detail": "structure=form button[type=button]",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=#gen",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=.btn-primary",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=#gen",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=.btn-primary",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "role",
+      "detail": "role=button name='Generate statement'",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "role",
+      "detail": "role=button name='Generate statement'",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "structure",
+      "detail": "structure=form button[type=button]",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "structure",
+      "detail": "structure=form button[type=button]",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=#gen",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=.btn-primary",
+      "frame": "main",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=#gen",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    },
+    {
+      "target": "form.generate",
+      "strategy": "css",
+      "detail": "css=.btn-primary",
+      "frame": "statement-request",
+      "count": 0,
+      "outcome": "none"
+    }
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/claude/bravebird-automation/portal_runner/runner.py\", line 66, in stage\n    result = await with_retry(lambda _a: fn(ctx), RetryPolicy(attempts=attempts), outcome, key)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/claude/bravebird-automation/portal_runner/retry.py\", line 75, in with_retry\n    return await fn(attempt)\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/claude/bravebird-automation/portal_runner/portals/mock.py\", line 177, in capture\n    gen = await ctx.resolve(T[\"generate\"])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/claude/bravebird-automation/portal_runner/portals/base.py\", line 75, in resolve\n    return await self.resolver.resolve(page or self.page, target, timeout_ms)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/claude/bravebird-automation/portal_runner/resolver.py\", line 185, in resolve\n    raise ElementNotFound(t.key, round_attempts)\nportal_runner.resolver.ElementNotFound: element 'form.generate' not found by any strategy (8 attempts)\n"
+}

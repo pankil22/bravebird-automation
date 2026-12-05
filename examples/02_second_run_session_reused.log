@@ -1,0 +1,19 @@
+22:12:57 INFO  runner | run 20261204-221257-mock-a52a: portal=mock input=mock.json
+22:12:57 INFO  runner | session: reused saved state (url: not redirected; identity marker: matches; api probe: HTTP 200)
+22:12:57 INFO  runner | stage session.restore          ok in    238 ms
+22:12:57 INFO  resolver | resolver: nav.accounts           -> structure structure=nav >> role=link[name='Accounts'] [frame=main]
+22:12:57 INFO  runner | stage nav.accounts             ok in     93 ms
+22:12:57 INFO  resolver | resolver: nav.account[Everyday Checking] -> role      role=link name='Everyday Checking' [frame=main]
+22:12:58 INFO  runner | stage nav.account              ok in    125 ms
+22:12:58 INFO  resolver | resolver: nav.statements         -> role      role=link name='Statements' [frame=main]
+22:12:58 INFO  runner | stage nav.statements           ok in    101 ms
+22:12:58 INFO  resolver | resolver: form.statement_type    -> role      role=combobox name='Statement type' [frame=statement-request]
+22:12:58 INFO  resolver | resolver: form.period            -> role      role=combobox name='Period' [frame=statement-request]
+22:12:58 INFO  resolver | resolver: form.format[PDF]       -> role      role=radio name='PDF' [frame=statement-request]
+22:12:58 INFO  resolver | resolver: form.include_transactions -> role      role=checkbox name='Include transactions' [frame=statement-request]
+22:12:58 INFO  runner | stage form.fill                ok in    801 ms
+22:12:58 INFO  resolver | resolver: form.generate          -> role      role=button name='Generate statement' [frame=statement-request]
+22:12:59 INFO  resolver | resolver: statement.download     -> role      role=link name=/download/i [frame=main]
+22:12:59 INFO  portal | captured Northwind_[REDACTED:account-number]_monthly_2026-10.pdf (1394 bytes) via native_download
+22:12:59 INFO  runner | stage capture.document         ok in    217 ms
+22:12:59 INFO  runner | run 20261204-221257-mock-a52a: SUCCESS in 2014 ms -> 20261204-221257-mock-a52a/manifest.json

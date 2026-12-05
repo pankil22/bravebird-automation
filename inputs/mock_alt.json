@@ -1,0 +1,7 @@
+{
+  "portal": "mock",
+  "base_url": "http://127.0.0.1:8765",
+  "account": "High-Yield Savings",
+  "statement": {"type": "Annual summary", "period": "2024", "format": "PDF", "include_transactions": false},
+  "capture": {"method": "download"}
+}

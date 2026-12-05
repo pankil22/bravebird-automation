@@ -1,0 +1,14 @@
+{
+  "portal": "github",
+  "repo": "pankil22/Gender-and-Emotion-detection-Using-Speech-Recognition-",
+  "release": {"tag": "v1.0.0", "asset": "Source code (zip)"},
+  "draft": {
+    "tag": "auto-{stamp}",
+    "target": "main",
+    "title": "Automation check {date}",
+    "notes": "Filled by portal_runner. Not published.",
+    "prerelease": true,
+    "submit": false
+  },
+  "capture": {"method": "download", "fallback": "print_pdf"}
+}

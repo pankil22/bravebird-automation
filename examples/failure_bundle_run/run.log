@@ -1,0 +1,23 @@
+22:13:35 INFO  runner | run 20261204-221335-mock-77a5: portal=mock input=mock.json
+22:13:36 INFO  runner | session: reused saved state (url: not redirected; identity marker: matches; api probe: HTTP 200)
+22:13:36 INFO  runner | stage session.restore          ok in    242 ms
+22:13:36 INFO  resolver | resolver: nav.accounts           -> structure structure=nav >> role=link[name='Accounts'] [frame=main]
+22:13:36 INFO  runner | stage nav.accounts             ok in     85 ms
+22:13:36 INFO  resolver | resolver: nav.account[Everyday Checking] -> role      role=link name='Everyday Checking' [frame=main]
+22:13:36 INFO  runner | stage nav.account              ok in     88 ms
+22:13:36 INFO  resolver | resolver: nav.statements         -> role      role=link name='Statements' [frame=main]
+22:13:36 INFO  runner | stage nav.statements           ok in    126 ms
+22:13:36 INFO  resolver | resolver: form.statement_type    -> role      role=combobox name='Statement type' [frame=statement-request]
+22:13:37 INFO  resolver | resolver: form.period            -> role      role=combobox name='Period' [frame=statement-request]
+22:13:37 INFO  resolver | resolver: form.format[PDF]       -> role      role=radio name='PDF' [frame=statement-request]
+22:13:37 INFO  resolver | resolver: form.include_transactions -> role      role=checkbox name='Include transactions' [frame=statement-request]
+22:13:37 INFO  runner | stage form.fill                ok in    793 ms
+22:13:45 WARNING resolver | resolver: form.generate not found after 31 rounds
+22:13:45 WARNING retry | capture.document: attempt 1 failed (ElementNotFound: element 'form.generate' not found by any strategy (8 attempts)) - retrying in 0.7s
+22:13:54 WARNING resolver | resolver: form.generate not found after 31 rounds
+22:13:54 WARNING retry | capture.document: attempt 2 failed (ElementNotFound: element 'form.generate' not found by any strategy (8 attempts)) - retrying in 2.5s
+22:14:05 WARNING resolver | resolver: form.generate not found after 31 rounds
+22:14:05 WARNING retry | capture.document: attempt 3 failed (ElementNotFound, retryable but budget exhausted) - giving up
+22:14:05 ERROR evidence | evidence bundle written: 20261204-221335-mock-77a5/evidence/capture.document
+22:14:05 ERROR runner | run failed at capture.document: element 'form.generate' not found by any strategy (8 attempts)
+22:14:05 INFO  runner | run 20261204-221335-mock-77a5: FAILED in 29741 ms -> 20261204-221335-mock-77a5/manifest.json

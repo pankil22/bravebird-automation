@@ -1,0 +1,7 @@
+{
+  "portal": "github",
+  "repo": "YOUR_USERNAME/YOUR_REPO",
+  "release": {"tag": "v0.9.0", "asset": "Source code (tar.gz)"},
+  "draft": {"tag": "v0.9.0", "title": "Existing tag check {date}", "notes": "Existing tag: target is not applicable."},
+  "capture": {"method": "download", "fallback": "print_pdf"}
+}

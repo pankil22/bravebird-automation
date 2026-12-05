@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{font-family:system-ui,Segoe UI,Arial;margin:0;background:#f4f6fa;color:#1b2333}
+.topbar{display:flex;justify-content:space-between;align-items:center;background:#123c69;color:#fff;padding:12px 24px}
+.topbar a{color:#fff;margin-right:16px;text-decoration:none}.wrap{max-width:860px;margin:24px auto;background:#fff;padding:24px;border-radius:8px;box-shadow:0 1px 4px #0002}
+.banner{background:#fff3cd;border:1px solid #e0c36b;padding:12px;border-radius:6px}.err{color:#b00020;margin:8px 0}
+.field{margin:14px 0}.field label{display:block;font-weight:600;margin-bottom:4px}input,select{padding:8px;min-width:260px}
+.btn{background:#123c69;color:#fff;border:0;padding:10px 18px;border-radius:6px;cursor:pointer}.tabs a{margin-right:18px}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:8px;text-align:left}
+ body{background:#fff}</style></head><body>
+<form id="stmt-form" class="stmt-form" onsubmit="return false" style="padding:16px">
+ <div class="field"><label for="stype">Statement type</label>
+  <select id="stype" name="type"><option value="">Select...</option><option value="monthly">Monthly</option>
+  <option value="annual">Annual summary</option><option value="tax">Tax certificate</option></select></div>
+ <div class="field"><label for="speriod">Period</label>
+  <select id="speriod" name="period"><option value="">Select a period</option><option value="2026-11">2026-11</option><option value="2026-10">2026-10</option><option value="2026-09">2026-09</option><option value="2026-08">2026-08</option><option value="2026-07">2026-07</option><option value="2026-06">2026-06</option><option value="2026-05">2026-05</option><option value="2026-04">2026-04</option><option value="2026-03">2026-03</option><option value="2026-02">2026-02</option><option value="2026-01">2026-01</option><option value="2025-12">2025-12</option></select></div>
+ <fieldset class="field"><legend>Format</legend>
+  <label><input type="radio" name="format" value="pdf" checked=""> PDF</label>
+  <label><input type="radio" name="format" value="csv"> CSV</label></fieldset>
+ <div class="field"><label><input type="checkbox" name="txns" id="txns" checked=""> Include transactions</label></div>
+ 
+ <p id="msg" class="err" role="alert"></p>
+</form>
+<script>
+const t = document.getElementById('stype'), per = document.getElementById('speriod');
+t.addEventListener('change', async () => {
+  per.disabled = true; per.innerHTML = '<option value="">Loading...</option>';
+  if (!t.value) return;
+  const r = await fetch('/api/periods?type=' + encodeURIComponent(t.value));
+  const list = await r.json();
+  per.innerHTML = '<option value="">Select a period</option>' + list.map(v => `<option value="${v}">${v}</option>`).join('');
+  per.disabled = false;
+});
+const g = document.getElementById('gen');
+if (g) g.addEventListener('click', () => {
+  if (!t.value || !per.value) { document.getElementById('msg').textContent = 'Choose a type and a period.'; return; }
+  const f = document.querySelector('input[name=format]:checked').value;
+  const qs = new URLSearchParams({account: '[REDACTED:account-id]', type: t.value, period: per.value, format: f,
+                                   txns: document.getElementById('txns').checked ? '1' : '0'});
+  window.open('/statements/view?' + qs.toString(), '_blank');
+});
+</script></body></html>

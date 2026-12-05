@@ -1,0 +1,208 @@
+{
+  "run_id": "20261204-221335-mock-77a5",
+  "portal": "mock",
+  "input_file": "inputs/mock.json",
+  "inputs": {
+    "portal": "mock",
+    "base_url": "http://127.0.0.1:8765",
+    "account": "Everyday Checking",
+    "statement": {
+      "type": "Monthly",
+      "period": "2026-10",
+      "format": "PDF",
+      "include_transactions": true
+    },
+    "capture": {
+      "method": "download"
+    }
+  },
+  "started_at": "2026-12-04T16:43:35.871+00:00",
+  "status": "failed",
+  "session": {
+    "saved_state": true,
+    "load": "loaded 3 cookies, saved 4s ago",
+    "reused": true,
+    "check": "valid",
+    "signals": [
+      "url: not redirected",
+      "identity marker: matches",
+      "api probe: HTTP 200"
+    ]
+  },
+  "stages": [
+    {
+      "key": "session.restore",
+      "status": "ok",
+      "started_at": "2026-12-04T16:43:36.371+00:00",
+      "duration_ms": 242,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "nav.accounts",
+      "status": "ok",
+      "started_at": "2026-12-04T16:43:36.613+00:00",
+      "duration_ms": 85,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "nav.account",
+      "status": "ok",
+      "started_at": "2026-12-04T16:43:36.699+00:00",
+      "duration_ms": 88,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "nav.statements",
+      "status": "ok",
+      "started_at": "2026-12-04T16:43:36.787+00:00",
+      "duration_ms": 126,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "form.fill",
+      "status": "ok",
+      "started_at": "2026-12-04T16:43:36.913+00:00",
+      "duration_ms": 793,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "capture.document",
+      "status": "failed",
+      "started_at": "2026-12-04T16:43:37.706+00:00",
+      "duration_ms": 27802,
+      "attempts": 3,
+      "history": [
+        {
+          "attempt": 1,
+          "error_type": "ElementNotFound",
+          "message": "element 'form.generate' not found by any strategy (8 attempts)",
+          "retryable": true,
+          "waited_s": 0.73
+        },
+        {
+          "attempt": 2,
+          "error_type": "ElementNotFound",
+          "message": "element 'form.generate' not found by any strategy (8 attempts)",
+          "retryable": true,
+          "waited_s": 2.5
+        },
+        {
+          "attempt": 3,
+          "error_type": "ElementNotFound",
+          "message": "element 'form.generate' not found by any strategy (8 attempts)",
+          "retryable": true,
+          "waited_s": 0.0
+        }
+      ]
+    }
+  ],
+  "pages_visited": [
+    {
+      "stage": "session.restore",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/dashboard",
+      "t_ms": 665
+    },
+    {
+      "stage": "nav.accounts",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/accounts",
+      "t_ms": 824
+    },
+    {
+      "stage": "nav.account",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/accounts/[REDACTED:account-id]",
+      "t_ms": 911
+    },
+    {
+      "stage": "nav.statements",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/accounts/[REDACTED:account-id]/statements",
+      "t_ms": 1011
+    },
+    {
+      "stage": "nav.statements",
+      "kind": "iframe",
+      "url": "http://127.0.0.1:8765/frames/statement-request?account=[REDACTED:account-id]",
+      "t_ms": 1040
+    }
+  ],
+  "captured_files": [],
+  "resolver_wins": [
+    {
+      "stage": "nav.accounts",
+      "target": "nav.accounts",
+      "strategy": "structure",
+      "detail": "structure=nav >> role=link[name='Accounts']",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "nav.account",
+      "target": "nav.account[Everyday Checking]",
+      "strategy": "role",
+      "detail": "role=link name='Everyday Checking'",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "nav.statements",
+      "target": "nav.statements",
+      "strategy": "role",
+      "detail": "role=link name='Statements'",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "form.fill",
+      "target": "form.statement_type",
+      "strategy": "role",
+      "detail": "role=combobox name='Statement type'",
+      "frame": "statement-request",
+      "round": 1
+    },
+    {
+      "stage": "form.fill",
+      "target": "form.period",
+      "strategy": "role",
+      "detail": "role=combobox name='Period'",
+      "frame": "statement-request",
+      "round": 1
+    },
+    {
+      "stage": "form.fill",
+      "target": "form.format[PDF]",
+      "strategy": "role",
+      "detail": "role=radio name='PDF'",
+      "frame": "statement-request",
+      "round": 1
+    },
+    {
+      "stage": "form.fill",
+      "target": "form.include_transactions",
+      "strategy": "role",
+      "detail": "role=checkbox name='Include transactions'",
+      "frame": "statement-request",
+      "round": 1
+    }
+  ],
+  "notes": {
+    "dependent_field": {
+      "parent": "Monthly",
+      "child": "2026-10",
+      "child_options_after_parent": 12
+    },
+    "form_frame": "iframe 'statement-request'"
+  },
+  "evidence": "evidence/capture.document",
+  "failed_stage": "capture.document",
+  "error": "ElementNotFound: element 'form.generate' not found by any strategy (8 attempts)",
+  "finished_at": "2026-12-04T16:44:05.613+00:00",
+  "total_ms": 29741
+}

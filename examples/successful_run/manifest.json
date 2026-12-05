@@ -1,0 +1,274 @@
+{
+  "run_id": "20261204-221254-mock-9619",
+  "portal": "mock",
+  "input_file": "inputs/mock.json",
+  "inputs": {
+    "portal": "mock",
+    "base_url": "http://127.0.0.1:8765",
+    "account": "Everyday Checking",
+    "statement": {
+      "type": "Monthly",
+      "period": "2026-10",
+      "format": "PDF",
+      "include_transactions": true
+    },
+    "capture": {
+      "method": "download"
+    }
+  },
+  "started_at": "2026-12-04T16:42:54.630+00:00",
+  "status": "success",
+  "session": {
+    "saved_state": false,
+    "load": "no saved state",
+    "reused": false,
+    "check": "skipped"
+  },
+  "stages": [
+    {
+      "key": "session.restore",
+      "status": "ok",
+      "started_at": "2026-12-04T16:42:55.074+00:00",
+      "duration_ms": 149,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "auth.login",
+      "status": "ok",
+      "started_at": "2026-12-04T16:42:55.222+00:00",
+      "duration_ms": 343,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "session.save",
+      "status": "ok",
+      "started_at": "2026-12-04T16:42:55.566+00:00",
+      "duration_ms": 10,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "nav.accounts",
+      "status": "ok",
+      "started_at": "2026-12-04T16:42:55.576+00:00",
+      "duration_ms": 91,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "nav.account",
+      "status": "ok",
+      "started_at": "2026-12-04T16:42:55.667+00:00",
+      "duration_ms": 82,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "nav.statements",
+      "status": "ok",
+      "started_at": "2026-12-04T16:42:55.749+00:00",
+      "duration_ms": 80,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "form.fill",
+      "status": "ok",
+      "started_at": "2026-12-04T16:42:55.829+00:00",
+      "duration_ms": 814,
+      "attempts": 1,
+      "history": []
+    },
+    {
+      "key": "capture.document",
+      "status": "ok",
+      "started_at": "2026-12-04T16:42:56.644+00:00",
+      "duration_ms": 203,
+      "attempts": 1,
+      "history": []
+    }
+  ],
+  "pages_visited": [
+    {
+      "stage": "auth.login",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/login",
+      "t_ms": 624
+    },
+    {
+      "stage": "auth.login",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/login/verify",
+      "t_ms": 800
+    },
+    {
+      "stage": "auth.login",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/dashboard",
+      "t_ms": 921
+    },
+    {
+      "stage": "nav.accounts",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/accounts",
+      "t_ms": 1020
+    },
+    {
+      "stage": "nav.account",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/accounts/[REDACTED:account-id]",
+      "t_ms": 1111
+    },
+    {
+      "stage": "nav.statements",
+      "kind": "page",
+      "url": "http://127.0.0.1:8765/accounts/[REDACTED:account-id]/statements",
+      "t_ms": 1187
+    },
+    {
+      "stage": "form.fill",
+      "kind": "iframe",
+      "url": "http://127.0.0.1:8765/frames/statement-request?account=[REDACTED:account-id]",
+      "t_ms": 1224
+    }
+  ],
+  "captured_files": [
+    {
+      "path": "files/Northwind_[REDACTED:account-number]_monthly_2026-10.pdf",
+      "bytes": 1394,
+      "sha256": "ed298f559e18f51f3585a641bb5a2f6bfe5a9e9032bd84672ea0744d867553c0",
+      "method": "native_download",
+      "source_url": "http://127.0.0.1:8765/statements/view?account=[REDACTED:account-id]&type=monthly&period=2026-10&format=pdf&txns=1",
+      "stage": "capture.document"
+    }
+  ],
+  "resolver_wins": [
+    {
+      "stage": "auth.login",
+      "target": "login.username",
+      "strategy": "role",
+      "detail": "role=textbox name='Username'",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "auth.login",
+      "target": "login.password",
+      "strategy": "label",
+      "detail": "label='Password'",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "auth.login",
+      "target": "login.continue",
+      "strategy": "role",
+      "detail": "role=button name='Continue'",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "auth.login",
+      "target": "2fa.code",
+      "strategy": "role",
+      "detail": "role=textbox name='Authentication code'",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "auth.login",
+      "target": "2fa.verify",
+      "strategy": "role",
+      "detail": "role=button name='Verify'",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "nav.accounts",
+      "target": "nav.accounts",
+      "strategy": "structure",
+      "detail": "structure=nav >> role=link[name='Accounts']",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "nav.account",
+      "target": "nav.account[Everyday Checking]",
+      "strategy": "role",
+      "detail": "role=link name='Everyday Checking'",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "nav.statements",
+      "target": "nav.statements",
+      "strategy": "role",
+      "detail": "role=link name='Statements'",
+      "frame": "main",
+      "round": 1
+    },
+    {
+      "stage": "form.fill",
+      "target": "form.statement_type",
+      "strategy": "role",
+      "detail": "role=combobox name='Statement type'",
+      "frame": "statement-request",
+      "round": 1
+    },
+    {
+      "stage": "form.fill",
+      "target": "form.period",
+      "strategy": "role",
+      "detail": "role=combobox name='Period'",
+      "frame": "statement-request",
+      "round": 1
+    },
+    {
+      "stage": "form.fill",
+      "target": "form.format[PDF]",
+      "strategy": "role",
+      "detail": "role=radio name='PDF'",
+      "frame": "statement-request",
+      "round": 1
+    },
+    {
+      "stage": "form.fill",
+      "target": "form.include_transactions",
+      "strategy": "role",
+      "detail": "role=checkbox name='Include transactions'",
+      "frame": "statement-request",
+      "round": 1
+    },
+    {
+      "stage": "capture.document",
+      "target": "form.generate",
+      "strategy": "role",
+      "detail": "role=button name='Generate statement'",
+      "frame": "statement-request",
+      "round": 1
+    },
+    {
+      "stage": "capture.document",
+      "target": "statement.download",
+      "strategy": "role",
+      "detail": "role=link name=/download/i",
+      "frame": "main",
+      "round": 1
+    }
+  ],
+  "notes": {
+    "second_factor_attempts": 1,
+    "dependent_field": {
+      "parent": "Monthly",
+      "child": "2026-10",
+      "child_options_after_parent": 12
+    },
+    "form_frame": "iframe 'statement-request'",
+    "new_tab": true
+  },
+  "evidence": null,
+  "finished_at": "2026-12-04T16:42:56.846+00:00",
+  "total_ms": 2217
+}

@@ -1,0 +1,30 @@
+cookies: 3 cookies
+22:13:30 INFO  runner | run 20261204-221330-mock-4406: portal=mock input=mock.json
+22:13:31 WARNING runner | session: saved state is dead (url: not redirected; identity marker: missing or other user; api probe: HTTP 401) -> full login
+22:13:31 INFO  runner | stage session.restore          ok in    418 ms
+22:13:31 INFO  resolver | resolver: login.username         -> role      role=textbox name='Username' [frame=main]
+22:13:31 INFO  resolver | resolver: login.password         -> label     label='Password' [frame=main]
+22:13:31 INFO  resolver | resolver: login.continue         -> role      role=button name='Continue' [frame=main]
+22:13:31 INFO  otp | totp: code issued for mock (attempt 1)
+22:13:31 INFO  resolver | resolver: 2fa.code               -> role      role=textbox name='Authentication code' [frame=main]
+22:13:31 INFO  resolver | resolver: 2fa.verify             -> role      role=button name='Verify' [frame=main]
+22:13:31 INFO  portal.mock | login: second factor accepted on attempt 1
+22:13:31 INFO  runner | stage auth.login               ok in    321 ms
+22:13:31 INFO  session | session: state saved
+22:13:31 INFO  runner | stage session.save             ok in     12 ms
+22:13:31 INFO  resolver | resolver: nav.accounts           -> structure structure=nav >> role=link[name='Accounts'] [frame=main]
+22:13:31 INFO  runner | stage nav.accounts             ok in    105 ms
+22:13:31 INFO  resolver | resolver: nav.account[Everyday Checking] -> role      role=link name='Everyday Checking' [frame=main]
+22:13:31 INFO  runner | stage nav.account              ok in     84 ms
+22:13:32 INFO  resolver | resolver: nav.statements         -> role      role=link name='Statements' [frame=main]
+22:13:32 INFO  runner | stage nav.statements           ok in     92 ms
+22:13:32 INFO  resolver | resolver: form.statement_type    -> role      role=combobox name='Statement type' [frame=statement-request]
+22:13:32 INFO  resolver | resolver: form.period            -> role      role=combobox name='Period' [frame=statement-request]
+22:13:32 INFO  resolver | resolver: form.format[PDF]       -> role      role=radio name='PDF' [frame=statement-request]
+22:13:32 INFO  resolver | resolver: form.include_transactions -> role      role=checkbox name='Include transactions' [frame=statement-request]
+22:13:32 INFO  runner | stage form.fill                ok in    812 ms
+22:13:32 INFO  resolver | resolver: form.generate          -> role      role=button name='Generate statement' [frame=statement-request]
+22:13:33 INFO  resolver | resolver: statement.download     -> role      role=link name=/download/i [frame=main]
+22:13:33 INFO  portal | captured Northwind_[REDACTED:account-number]_monthly_2026-10.pdf (1394 bytes) via native_download
+22:13:33 INFO  runner | stage capture.document         ok in    202 ms
+22:13:33 INFO  runner | run 20261204-221330-mock-4406: SUCCESS in 2494 ms -> 20261204-221330-mock-4406/manifest.json
